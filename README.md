@@ -7,7 +7,7 @@
 <p align="center">지금 상황에 맞는 한 끼를 룰렛으로 골라 주는 메뉴 추천 웹 서비스</p>
 
 점심·저녁·야식 메뉴가 고민될 때, 지금 상황에 맞는 메뉴를 룰렛으로 골라주는 웹 서비스입니다.
-식사 시간·인원·예산·원하는 느낌만 고르면 118가지 메뉴 중에서 딱 맞는 한 끼를 뽑아 드려요.
+식사 시간·인원·예산·원하는 느낌만 고르면 270가지가 넘는 메뉴 중에서 딱 맞는 한 끼를 뽑아 드려요.
 
 ## 주요 기능
 
@@ -39,6 +39,7 @@ npm run dev
 ```bash
 npm run build   # 프로덕션 빌드
 npm run lint    # 린트
+npm test        # 메뉴 데이터 검사(id·이름 중복, 필수 필드, 조합별 후보 수)
 ```
 
 ## Vercel 배포
@@ -57,4 +58,5 @@ lib/menus.ts    메뉴 데이터셋 (카테고리·시간·인원·예산·느�
 lib/filters.ts  필터링, 조건 완화 제안, 가중치 랜덤 선택
 lib/storage.ts  localStorage 스토어 (useSyncExternalStore)
 public/sw.js    오프라인 캐시용 서비스 워커
+tests/          메뉴 데이터 검사 (node --test)
 ```
